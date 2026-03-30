@@ -1,0 +1,4 @@
+timestamp,model,tokens_prompt,tokens_completion,total_tokens,latency_ms,estimated_cost_usd
+2026-03-30T01:44:17.252925+00:00,gpt-4.1-mini,245,62,307,3706,0.000197
+2026-03-30T01:50:52.456349+00:00,gpt-4.1-mini,243,72,315,3255,0.000212
+2026-03-30T02:28:56.279100+00:00,gpt-5.4-nano,360,73,433,3043,0.000163
